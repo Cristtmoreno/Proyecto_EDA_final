@@ -1,0 +1,4 @@
+prueba,estadistico,p_valor,n
+Spearman importe del pedido vs valoracion,-0.039449099708089165,2.5298973925179836e-34,95832
+Mann-Whitney valoracion tardia vs puntual,150902734.0,0.0,95824
+Spearman poblacion estatal vs pedidos,0.855921855921856,1.2588323736591607e-08,27
